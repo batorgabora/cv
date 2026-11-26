@@ -1,3 +1,5 @@
+/* pretty much just stole it from the Pink Floyd website */
+
 function initMarqueeSteadyLeft() {
   // find every marquee container on the page
   document.querySelectorAll("[data-marquee-scroll-direction-target]").forEach((marquee) => {
